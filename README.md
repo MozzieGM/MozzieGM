@@ -27,6 +27,13 @@
   <img src="https://img.shields.io/github/followers/MozzieGM?label=Followers&style=for-the-badge&color=39ff14&logo=github&logoColor=white" alt="GitHub followers" />
 </p>
 
+## 🌱 Currently Exploring
+
+- 🤖 **AI & automation** — building assistants and agent-powered tools
+- 🛡️ **Cybersecurity** — recon and network analysis tooling for authorized testing
+- 🌐 **Modern web & APIs** — TypeScript, React, Next.js and Python backends
+- 📊 **Data science** — Python, NumPy and Matplotlib
+
 ## 🌐 Connect with Me
 
 <div align="center">
