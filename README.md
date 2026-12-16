@@ -8,12 +8,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=39FF14&center=true&vCenter=true&width=720&lines=Passion+for+Programming+%F0%9F%92%BB;Code+%2F+Security+%2F+Cloud+%2F+Automation+%2F+AI;Let%27s+create+something+amazing+together!" alt="Typing animation" />
 </p>
 
-<div align="center">
-  <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExdmJ4NTlrdTFhY2V1Z3lpaDh4bXhuZnNwbTliM3gyaHpyMzFwMHF0MSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/bJ4TVNYNUympPgcpem/giphy.webp" width="200" alt="Coding GIF" />
-</div>
-
-<br/>
-
 ## 🧑‍💻 About Me
 
 > **Hello, I'm Gabriel Martinez de Souza — aka MozzieGM!** I have a deep passion for programming, with extensive skills in languages like **Python** and **Java**, as well as experience in **web development** and **data science**.
