@@ -67,6 +67,16 @@
 
 </div>
 
+## 🚀 Featured Projects
+
+| Project | Stack | What it does |
+|---|---|---|
+| [**PolySend**](https://github.com/MozzieGM/PolySend) | TypeScript | Live email-writing studio powered by OpenCode Go models (EN/PT) |
+| [**DuckCamASCII**](https://github.com/MozzieGM/DuckCamASCII) | Python | Turns any camera into real-time ASCII art with AI person segmentation (YOLO) and a modern GUI |
+| [**sexta-feira**](https://github.com/MozzieGM/sexta-feira) | Python | AI assistant inspired by F.R.I.D.A.Y. with IoT control and voice commands |
+| [**WiFiSplit**](https://github.com/MozzieGM/WiFiSplit) | Python | Analyzes Wi-Fi PCAP files, extracts WPA/WPA2 handshakes and runs Aircrack-ng in parallel for authorized security testing |
+| [**haras-elite-pro**](https://github.com/MozzieGM/haras-elite-pro) | PHP | Complete ERP system for horse farm management |
+
 ## 📊 GitHub Stats
 
 <div align="center">
