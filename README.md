@@ -5,7 +5,7 @@
 <h1 align="center">Hello World 👋<br/>Welcome to My Crazy World!</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=39FF14&center=true&vCenter=true&width=650&lines=Passion+for+Programming+%F0%9F%92%BB;Python+%7C+Java+%7C+Web+%7C+Data+Science;Let%27s+create+something+amazing+together!" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=39FF14&center=true&vCenter=true&width=720&lines=Passion+for+Programming+%F0%9F%92%BB;Code+%2F+Security+%2F+Cloud+%2F+Automation+%2F+AI;Let%27s+create+something+amazing+together!" alt="Typing animation" />
 </p>
 
 <div align="center">
@@ -16,7 +16,7 @@
 
 ## 🧑‍💻 About Me
 
-> **Hello, I'm MozzieGM!** I have a deep passion for programming, with extensive skills in languages like **Python** and **Java**, as well as experience in **web development** and **data science**.
+> **Hello, I'm Gabriel Martinez de Souza — aka MozzieGM!** I have a deep passion for programming, with extensive skills in languages like **Python** and **Java**, as well as experience in **web development** and **data science**.
 >
 > My journey began in **2013** as *Mozzie*, and in **2024**, I adopted **GM** to mark a new phase in my coding adventures.
 >
@@ -26,6 +26,15 @@
   <img src="https://komarev.com/ghpvc/?username=MozzieGM&label=Profile%20Views&color=39ff14&style=for-the-badge" alt="Profile views" />
   <img src="https://img.shields.io/github/followers/MozzieGM?label=Followers&style=for-the-badge&color=39ff14&logo=github&logoColor=white" alt="GitHub followers" />
 </p>
+
+## 💼 What I Do
+
+- 💻 **Software Development** — building reliable applications and tools from idea to production
+- ☁️ **Cloud & DevOps** — deploying and automating infrastructure
+- 🔗 **Automation & Integration** — connecting systems and eliminating repetitive work
+- 🛡️ **Cybersecurity (Red Team)** — offensive security, recon and authorized testing
+- 🏗️ **Architecture & Solutions** — designing scalable, well-structured systems
+- 📊 **Data & AI** — data science, AI assistants and intelligent automation
 
 ## 🌱 Currently Exploring
 
@@ -37,6 +46,9 @@
 ## 🌐 Connect with Me
 
 <div align="center">
+  <a href="https://www.linkedin.com/in/gabrielmartinezdesouza/">
+    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
   <a href="https://www.youtube.com/channel/UCbxKOFn_SjLirHEIKr2bAQw">
     <img src="https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white" alt="YouTube" />
   </a>
@@ -79,6 +91,13 @@
 <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python" />
 <img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
 <img src="https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+
+**DevOps & Tools**
+
+<img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+<img src="https://img.shields.io/badge/linux-%23FCC624.svg?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+<img src="https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
 
 </div>
 
