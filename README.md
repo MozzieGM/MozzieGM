@@ -67,7 +67,7 @@
 
 <div align="center">
   <a href="https://tryhackme.com/p/MozzieGM">
-    <img src="https://tryhackme-badges.s3.amazonaws.com/MozzieGM.png" alt="TryHackMe profile badge - MozzieGM" />
+    <img src="thm-badge.png" alt="TryHackMe profile badge - MozzieGM" width="400" />
   </a>
 </div>
 

@@ -1,0 +1,42 @@
+name: Update TryHackMe badge
+
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-badge:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch live TryHackMe badge
+        run: |
+          set -euo pipefail
+          EMBED="https://tryhackme.com/badge/t/d1fad8e57fbc37043a85af8fb822943221c7b087a59f1bdfedd3b5460e91cd7694fb890cbe734bfef7552e9028b0abac/embed?theme=dark&_=$(date +%s)"
+          ENCODED=$(python3 -c 'import sys, urllib.parse; print(urllib.parse.quote(sys.argv[1], safe=""))' "$EMBED")
+          URL="https://api.microlink.io/?url=${ENCODED}&screenshot=true&meta=false&embed=screenshot.url&viewport.width=400&viewport.height=172&screenshot.fullPage=false"
+          curl -fsSL --retry 3 --max-time 90 -o thm-badge.new.png "$URL"
+          python3 - <<'PY'
+          with open("thm-badge.new.png", "rb") as f:
+              sig = f.read(8)
+          if sig != b"\x89PNG\r\n\x1a\n":
+              raise SystemExit("Downloaded file is not a PNG")
+          PY
+          mv thm-badge.new.png thm-badge.png
+
+      - name: Commit updated badge
+        run: |
+          if git diff --quiet -- thm-badge.png; then
+            echo "Badge is already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add thm-badge.png
+          git commit -m "chore: refresh TryHackMe badge"
+          git push
