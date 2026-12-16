@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="banner-github-mozziegm.jpg" alt="MozzieGM banner" width="100%" />
+  <img src="banner-github-mozziegm.png" alt="MozzieGM banner" width="100%" />
 </div>
 
 <h1 align="center">Hello World 👋<br/>Welcome to My Crazy World!</h1>
